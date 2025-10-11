@@ -1,5 +1,18 @@
 <html>
   <body>
+    <div>
+      <a href="{% url 'home' %}">Favorite Movies</a>
+      <a href="{% url 'about' %}">About</a>
+    </div>
     <h1>My Favorite Movies!</h1>
+    {% if movies %}
+      <ul>
+        {% for movie in movies %}
+          <li>{{ movie|title }}</li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <p>No favorite movies..</p>
+    {% endif %}
   </body>
 </html>
