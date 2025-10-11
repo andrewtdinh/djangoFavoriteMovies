@@ -1,9 +1,6 @@
-<html>
-  <body>
-    <div>
-      <a href="{% url 'home' %}">Favorite Movies</a>
-      <a href="{% url 'about' %}">About</a>
-    </div>
+{% extends 'movies/_base.html' %}
+
+{% block content %}
     <h1>My Favorite Movies!</h1>
     {% if movies %}
       <ul>
@@ -14,5 +11,4 @@
     {% else %}
       <p>No favorite movies..</p>
     {% endif %}
-  </body>
-</html>
+{% endblock %}
