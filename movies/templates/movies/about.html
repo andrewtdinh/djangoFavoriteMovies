@@ -1,5 +1,7 @@
 {% extends 'movies/_base.html' %}
 
 {% block content %}
-  <h1>Sci-Fi, Thrillers, Horrors, Comedies</h1>
+<h1>I like sci-fi, thrillers, horrors, and comedies.</h1>
+{% load static %}
+<img style="width:100px;" src="{% static 'movies/my_profile.jpeg' %}" alt="My Profile Image">
 {% endblock %}
